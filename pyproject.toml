@@ -7,7 +7,7 @@ dependencies = [
     "ansible-core>=2.19,<2.22",
     "molecule>=25.7,<27",
     "pytest>=8,<10",
-    "pytest-testinfra>=10,<11",
+    "pytest-testinfra>=11,<12",
     "PyYAML>=6,<7",
 ]
 
